@@ -1,0 +1,7 @@
+streamlit>=1.50
+# Samakan versi TensorFlow dengan yang dipakai di Google Colab
+# (lihat output Langkah 1 notebook, baris "TensorFlow: ..."), contoh: tensorflow==2.19.0
+tensorflow>=2.16
+opencv-python-headless
+numpy
+pillow

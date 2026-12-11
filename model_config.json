@@ -1,0 +1,13 @@
+{
+  "class_names": [
+    "daisy",
+    "dandelion",
+    "rose",
+    "sunflower",
+    "tulip"
+  ],
+  "img_size": 128,
+  "color_mode": "RGB",
+  "normalization": "bagi nilai piksel dengan 255.0",
+  "test_accuracy": 0.8009259104728699
+}
